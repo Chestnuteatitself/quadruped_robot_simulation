@@ -1,0 +1,17 @@
+# MATLAB / Simulink generated files
+slprj/
+codegen/
+*.slxc
+*.autosave
+*.asv
+*.m~
+*.slx.r*
+*.slx.original
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
